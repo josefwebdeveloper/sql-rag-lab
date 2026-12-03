@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q01",
+    "question": "When in March should the compiler pilot start?",
+    "relevant_sources": ["note:1"],
+    "reference_answer": "The compiler pilot should start in March."
+  },
+  {
+    "id": "q02",
+    "question": "Will the customer prepay for a discount?",
+    "relevant_sources": ["note:2"],
+    "reference_answer": "They will prepay the annual platform for a 15 percent discount."
+  },
+  {
+    "id": "q03",
+    "question": "Did the migration go live in November?",
+    "relevant_sources": ["note:3"],
+    "reference_answer": "Yes. The COBOL migration went live in November with zero data loss."
+  },
+  {
+    "id": "q04",
+    "question": "Does the workshop include key rotation?",
+    "relevant_sources": ["note:4"],
+    "reference_answer": "Alan asked for threat modeling and key rotation."
+  },
+  {
+    "id": "q05",
+    "question": "Must the trajectory module run offline?",
+    "relevant_sources": ["note:5"],
+    "reference_answer": "Yes. It must run offline and pass the historical regression suite."
+  },
+  {
+    "id": "q06",
+    "question": "Was legacy support lost to an internal renewal?",
+    "relevant_sources": ["note:6"],
+    "reference_answer": "Yes. NASA Langley chose an internal renewal."
+  },
+  {
+    "id": "q07",
+    "question": "Who asked for a security whitepaper?",
+    "relevant_sources": ["note:7"],
+    "reference_answer": "Grace wants a security whitepaper before procurement."
+  },
+  {
+    "id": "q08",
+    "question": "What is the 10000 USD budget cap for?",
+    "relevant_sources": ["note:8"],
+    "reference_answer": "Alan capped the workshop budget at 10000 USD."
+  },
+  {
+    "id": "q09",
+    "question": "Who is Miriam on this account?",
+    "relevant_sources": ["note:9"],
+    "reference_answer": "Miriam Chen is Ada's procurement contact."
+  },
+  {
+    "id": "q10",
+    "question": "Is SOC 2 required before the statement of work?",
+    "relevant_sources": ["note:10"],
+    "reference_answer": "Navy Computing requires SOC 2 Type II first."
+  },
+  {
+    "id": "q11",
+    "question": "Is the workshop held in London?",
+    "relevant_sources": ["note:11"],
+    "reference_answer": "Yes. It is a single day in London, not a webinar."
+  },
+  {
+    "id": "q12",
+    "question": "Must trajectory data stay in Frankfurt?",
+    "relevant_sources": ["note:12"],
+    "reference_answer": "Yes. Trajectory data must stay in Frankfurt."
+  },
+  {
+    "id": "q13",
+    "question": "Does the pilot cover the embedded team?",
+    "relevant_sources": ["note:13"],
+    "reference_answer": "Yes. The compiler pilot covers 12 embedded engineers."
+  },
+  {
+    "id": "q14",
+    "question": "Is there a rollback plan for the batch window?",
+    "relevant_sources": ["note:14"],
+    "reference_answer": "Grace asked for a rollback that restores the batch window in 30 minutes."
+  },
+  {
+    "id": "q15",
+    "question": "Will the labs cover the Enigma?",
+    "relevant_sources": ["note:15"],
+    "reference_answer": "Alan wants labs on the Enigma and on envelope encryption."
+  },
+  {
+    "id": "q16",
+    "question": "Is the champion demo in February?",
+    "relevant_sources": ["note:16"],
+    "reference_answer": "Katherine will champion the deal if the February demo succeeds."
+  },
+  {
+    "id": "q17",
+    "question": "What happens after the security questionnaire?",
+    "relevant_sources": ["note:17"],
+    "reference_answer": "Legal review takes three weeks after the questionnaire."
+  },
+  {
+    "id": "q18",
+    "question": "Is the won deal billed in arrears?",
+    "relevant_sources": ["note:18"],
+    "reference_answer": "Yes. It is billed annually in arrears, net 45."
+  },
+  {
+    "id": "q19",
+    "question": "Are session recordings allowed?",
+    "relevant_sources": ["note:19"],
+    "reference_answer": "No. Alan forbade session recordings."
+  },
+  {
+    "id": "q20",
+    "question": "What is the Mercury fixture?",
+    "relevant_sources": ["note:20"],
+    "reference_answer": "Mercury is the regression fixture and it has 240 cases."
+  }
+]
